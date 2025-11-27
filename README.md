@@ -94,7 +94,7 @@ Cíntia Ramos de Abreu
 
 🔗 GitHub: https://github.com/cintiaramos-dev
 
-🔗 LinkedIn: linkedin.com/in/cíntia-ramos-de-abreu-a83665394
+🔗 LinkedIn: https://www.linkedin.com/in/c%C3%ADntia-ramos-de-abreu-a83665394
 
 📜 Licença
 
