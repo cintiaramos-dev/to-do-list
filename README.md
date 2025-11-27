@@ -60,6 +60,11 @@ Pronto! O sistema roda diretamente no navegador.
 
 🖼️ Capturas de Tela
 
+### 🌞 Tema Claro
+![Tema Claro](./img/tema-claro.png)
+
+### 🌙 Tema Escuro
+![Tema Escuro](./img/tema-escuro.png)
 
 🌗 Tema Claro/Escuro
 
