@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List Dev</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header class="top-header">
+        <h1>📋 To Do List</h1>
+        <button id="themeToggle">🌙</button>
+    </header>
+
+    <div class="input-area">
+        <input type="text" id="taskInput" placeholder="Digite uma tarefa...">
+        <input type="date" id="taskDate">
+        <input type="time" id="taskTime">
+        <button id="addBtn">Adicionar</button>
+    </div>
+
+    <input type="text" id="search" placeholder="🔎 Buscar tarefa..." />
+
+    <div class="filters">
+        <button class="filter" data-filter="all">Todas</button>
+        <button class="filter" data-filter="today">Hoje</button>
+        <button class="filter" data-filter="tomorrow">Amanhã</button>
+        <button class="filter" data-filter="week">Semana</button>
+        <button class="filter" data-filter="done">Concluídas</button>
+    </div>
+
+    <h2>📌 Tarefas Agendadas</h2>
+    <ul id="pendingList"></ul>
+
+    <h2>✔ Tarefas Concluídas</h2>
+    <ul id="doneList"></ul>
+
+
+    <footer class="footer">
+    Desenvolvedora <strong>Cíntia Ramos de Abreu</strong> — © Todos os direitos reservados
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
